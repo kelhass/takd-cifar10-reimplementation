@@ -1,0 +1,232 @@
+[
+    {
+        "path": [
+            "plain10",
+            "plain6",
+            "plain4",
+            "plain2"
+        ],
+        "path_name": "plain10 -> plain6 -> plain4 -> plain2",
+        "steps": [
+            {
+                "teacher_size": "plain10",
+                "student_size": "plain6",
+                "checkpoint_name": "k_student:plain6_teacher:plain10.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_plain10_teacher.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_teachers",
+                "run_tag": "",
+                "status": "reused_existing_checkpoint",
+                "accuracy": 81.85,
+                "best_epoch": null,
+                "saved_checkpoint_path": null
+            },
+            {
+                "teacher_size": "plain6",
+                "student_size": "plain4",
+                "checkpoint_name": "k_student:plain4_teacher:plain6_multi_takd_plain10-plain6-plain4.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_student:plain6_teacher:plain10.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "run_tag": "multi_takd_plain10-plain6-plain4",
+                "status": "trained_new_checkpoint",
+                "accuracy": 78.87,
+                "best_epoch": 17,
+                "saved_checkpoint_path": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain4_teacher:plain6_multi_takd_plain10-plain6-plain4.pth"
+            },
+            {
+                "teacher_size": "plain4",
+                "student_size": "plain2",
+                "checkpoint_name": "k_student:plain2_teacher:plain4_multi_takd_plain10-plain6-plain4-plain2.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_student:plain4_teacher:plain6_multi_takd_plain10-plain6-plain4.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "run_tag": "multi_takd_plain10-plain6-plain4-plain2",
+                "status": "trained_new_checkpoint",
+                "accuracy": 72.91,
+                "best_epoch": 137,
+                "saved_checkpoint_path": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain2_teacher:plain4_multi_takd_plain10-plain6-plain4-plain2.pth"
+            }
+        ],
+        "final_student_size": "plain2",
+        "final_student_checkpoint": "k_student:plain2_teacher:plain4_multi_takd_plain10-plain6-plain4-plain2.pth",
+        "final_student_accuracy": 72.91,
+        "final_student_best_epoch": 137
+    },
+    {
+        "path": [
+            "plain10",
+            "plain8",
+            "plain4",
+            "plain2"
+        ],
+        "path_name": "plain10 -> plain8 -> plain4 -> plain2",
+        "steps": [
+            {
+                "teacher_size": "plain10",
+                "student_size": "plain8",
+                "checkpoint_name": "k_student:plain8_teacher:plain10.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_plain10_teacher.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_teachers",
+                "run_tag": "",
+                "status": "reused_existing_checkpoint",
+                "accuracy": 83.63,
+                "best_epoch": null,
+                "saved_checkpoint_path": null
+            },
+            {
+                "teacher_size": "plain8",
+                "student_size": "plain4",
+                "checkpoint_name": "k_student:plain4_teacher:plain8_multi_takd_plain10-plain8-plain4.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_student:plain8_teacher:plain10.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "run_tag": "multi_takd_plain10-plain8-plain4",
+                "status": "trained_new_checkpoint",
+                "accuracy": 77.65,
+                "best_epoch": 17,
+                "saved_checkpoint_path": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain4_teacher:plain8_multi_takd_plain10-plain8-plain4.pth"
+            },
+            {
+                "teacher_size": "plain4",
+                "student_size": "plain2",
+                "checkpoint_name": "k_student:plain2_teacher:plain4_multi_takd_plain10-plain8-plain4-plain2.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_student:plain4_teacher:plain8_multi_takd_plain10-plain8-plain4.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "run_tag": "multi_takd_plain10-plain8-plain4-plain2",
+                "status": "trained_new_checkpoint",
+                "accuracy": 72.74,
+                "best_epoch": 137,
+                "saved_checkpoint_path": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain2_teacher:plain4_multi_takd_plain10-plain8-plain4-plain2.pth"
+            }
+        ],
+        "final_student_size": "plain2",
+        "final_student_checkpoint": "k_student:plain2_teacher:plain4_multi_takd_plain10-plain8-plain4-plain2.pth",
+        "final_student_accuracy": 72.74,
+        "final_student_best_epoch": 137
+    },
+    {
+        "path": [
+            "plain10",
+            "plain8",
+            "plain6",
+            "plain2"
+        ],
+        "path_name": "plain10 -> plain8 -> plain6 -> plain2",
+        "steps": [
+            {
+                "teacher_size": "plain10",
+                "student_size": "plain8",
+                "checkpoint_name": "k_student:plain8_teacher:plain10.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_plain10_teacher.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_teachers",
+                "run_tag": "",
+                "status": "reused_existing_checkpoint",
+                "accuracy": 83.63,
+                "best_epoch": null,
+                "saved_checkpoint_path": null
+            },
+            {
+                "teacher_size": "plain8",
+                "student_size": "plain6",
+                "checkpoint_name": "k_student:plain6_teacher:plain8_multi_takd_plain10-plain8-plain6.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_student:plain8_teacher:plain10.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "run_tag": "multi_takd_plain10-plain8-plain6",
+                "status": "trained_new_checkpoint",
+                "accuracy": 82.24,
+                "best_epoch": 20,
+                "saved_checkpoint_path": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain6_teacher:plain8_multi_takd_plain10-plain8-plain6.pth"
+            },
+            {
+                "teacher_size": "plain6",
+                "student_size": "plain2",
+                "checkpoint_name": "k_student:plain2_teacher:plain6_multi_takd_plain10-plain8-plain6-plain2.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_student:plain6_teacher:plain8_multi_takd_plain10-plain8-plain6.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "run_tag": "multi_takd_plain10-plain8-plain6-plain2",
+                "status": "trained_new_checkpoint",
+                "accuracy": 72.49,
+                "best_epoch": 82,
+                "saved_checkpoint_path": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain2_teacher:plain6_multi_takd_plain10-plain8-plain6-plain2.pth"
+            }
+        ],
+        "final_student_size": "plain2",
+        "final_student_checkpoint": "k_student:plain2_teacher:plain6_multi_takd_plain10-plain8-plain6-plain2.pth",
+        "final_student_accuracy": 72.49,
+        "final_student_best_epoch": 82
+    },
+    {
+        "path": [
+            "plain10",
+            "plain8",
+            "plain6",
+            "plain4",
+            "plain2"
+        ],
+        "path_name": "plain10 -> plain8 -> plain6 -> plain4 -> plain2",
+        "steps": [
+            {
+                "teacher_size": "plain10",
+                "student_size": "plain8",
+                "checkpoint_name": "k_student:plain8_teacher:plain10.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_plain10_teacher.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_teachers",
+                "run_tag": "",
+                "status": "reused_existing_checkpoint",
+                "accuracy": 83.63,
+                "best_epoch": null,
+                "saved_checkpoint_path": null
+            },
+            {
+                "teacher_size": "plain8",
+                "student_size": "plain6",
+                "checkpoint_name": "k_student:plain6_teacher:plain8_multi_takd_plain10-plain8-plain6.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_student:plain8_teacher:plain10.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "run_tag": "multi_takd_plain10-plain8-plain6",
+                "status": "reused_existing_checkpoint",
+                "accuracy": 82.24,
+                "best_epoch": null,
+                "saved_checkpoint_path": null
+            },
+            {
+                "teacher_size": "plain6",
+                "student_size": "plain4",
+                "checkpoint_name": "k_student:plain4_teacher:plain6_multi_takd_plain10-plain8-plain6-plain4.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_student:plain6_teacher:plain8_multi_takd_plain10-plain8-plain6.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "run_tag": "multi_takd_plain10-plain8-plain6-plain4",
+                "status": "trained_new_checkpoint",
+                "accuracy": 78.18,
+                "best_epoch": 17,
+                "saved_checkpoint_path": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain4_teacher:plain6_multi_takd_plain10-plain8-plain6-plain4.pth"
+            },
+            {
+                "teacher_size": "plain4",
+                "student_size": "plain2",
+                "checkpoint_name": "k_student:plain2_teacher:plain4_multi_takd_plain10-plain8-plain6-plain4-plain2.pth",
+                "checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "teacher_checkpoint": "k_student:plain4_teacher:plain6_multi_takd_plain10-plain8-plain6-plain4.pth",
+                "teacher_checkpoint_dir": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students",
+                "run_tag": "multi_takd_plain10-plain8-plain6-plain4-plain2",
+                "status": "trained_new_checkpoint",
+                "accuracy": 72.67,
+                "best_epoch": 138,
+                "saved_checkpoint_path": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain2_teacher:plain4_multi_takd_plain10-plain8-plain6-plain4-plain2.pth"
+            }
+        ],
+        "final_student_size": "plain2",
+        "final_student_checkpoint": "k_student:plain2_teacher:plain4_multi_takd_plain10-plain8-plain6-plain4-plain2.pth",
+        "final_student_accuracy": 72.67,
+        "final_student_best_epoch": 138
+    }
+]

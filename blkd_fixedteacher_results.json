@@ -1,0 +1,41 @@
+[
+    {
+        "teacher_size": "plain10",
+        "teacher_checkpoint": "k_plain10_teacher.pth",
+        "teacher_accuracy": 86.2,
+        "student_size": "plain4",
+        "student_checkpoint": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain4_teacher:plain10.pth",
+        "student_accuracy": 78.09,
+        "student_best_epoch": 13,
+        "baseline_nokd_student_checkpoint": "k_plain4_teacher.pth",
+        "baseline_nokd_student_accuracy": 75.05,
+        "accuracy_gain_from_baseline": 3.0400000000000063,
+        "relative_gain_from_baseline_percent": 4.050632911392413
+    },
+    {
+        "teacher_size": "plain10",
+        "teacher_checkpoint": "k_plain10_teacher.pth",
+        "teacher_accuracy": 86.2,
+        "student_size": "plain6",
+        "student_checkpoint": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain6_teacher:plain10.pth",
+        "student_accuracy": 81.85,
+        "student_best_epoch": 23,
+        "baseline_nokd_student_checkpoint": "k_plain6_teacher.pth",
+        "baseline_nokd_student_accuracy": 80.53,
+        "accuracy_gain_from_baseline": 1.3199999999999932,
+        "relative_gain_from_baseline_percent": 1.6391406929094663
+    },
+    {
+        "teacher_size": "plain10",
+        "teacher_checkpoint": "k_plain10_teacher.pth",
+        "teacher_accuracy": 86.2,
+        "student_size": "plain8",
+        "student_checkpoint": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain8_teacher:plain10.pth",
+        "student_accuracy": 83.63,
+        "student_best_epoch": 123,
+        "baseline_nokd_student_checkpoint": "k_plain8_teacher.pth",
+        "baseline_nokd_student_accuracy": 82.96,
+        "accuracy_gain_from_baseline": 0.6700000000000017,
+        "relative_gain_from_baseline_percent": 0.8076181292189029
+    }
+]

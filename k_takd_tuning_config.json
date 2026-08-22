@@ -1,0 +1,17 @@
+{
+    "study_name": "TAKD_plain10_plain8_plain2_tuning",
+    "n_trials": 18,
+    "sampler_seed": 31,
+    "student_size": "plain2",
+    "teacher_size": "plain10",
+    "ta_size": "plain8",
+    "search_space": {
+        "lambda_student": {
+            "low": 0.05,
+            "high": 1.0,
+            "step": 0.05
+        },
+        "T_student": [1, 2, 5, 10, 15, 20],
+        "seed": [20, 31, 55]
+    }
+}

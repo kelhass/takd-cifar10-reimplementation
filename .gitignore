@@ -1,0 +1,21 @@
+# Python cache and environment files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS metadata
+.DS_Store
+
+# Downloaded datasets
+data/
+cifar-10-batches-py/
+cifar-10-python.tar.gz
+
+# Optuna study databases and tuning-only checkpoints
+*.db
+k_saved_tuning/
+*optuna_trial*.pth
+
+# Large ad hoc archives
+*.zip

@@ -1,0 +1,54 @@
+[
+    {
+        "teacher_size": "plain4",
+        "teacher_checkpoint": "k_plain4_teacher.pth",
+        "teacher_accuracy": 75.05,
+        "student_size": "plain2",
+        "student_checkpoint": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain2_teacher:plain4.pth",
+        "student_accuracy": 72.1,
+        "student_best_epoch": 118,
+        "baseline_nokd_student_checkpoint": "k_plain2_teacher.pth",
+        "baseline_nokd_student_accuracy": 70.28,
+        "accuracy_gain_from_baseline": 1.8199999999999932,
+        "relative_gain_from_baseline_percent": 2.589641434262939
+    },
+    {
+        "teacher_size": "plain6",
+        "teacher_checkpoint": "k_plain6_teacher.pth",
+        "teacher_accuracy": 80.53,
+        "student_size": "plain2",
+        "student_checkpoint": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain2_teacher:plain6.pth",
+        "student_accuracy": 72.15,
+        "student_best_epoch": 93,
+        "baseline_nokd_student_checkpoint": "k_plain2_teacher.pth",
+        "baseline_nokd_student_accuracy": 70.28,
+        "accuracy_gain_from_baseline": 1.8700000000000045,
+        "relative_gain_from_baseline_percent": 2.6607854297097386
+    },
+    {
+        "teacher_size": "plain8",
+        "teacher_checkpoint": "k_plain8_teacher.pth",
+        "teacher_accuracy": 82.96,
+        "student_size": "plain2",
+        "student_checkpoint": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain2_teacher:plain8.pth",
+        "student_accuracy": 72.22,
+        "student_best_epoch": 99,
+        "baseline_nokd_student_checkpoint": "k_plain2_teacher.pth",
+        "baseline_nokd_student_accuracy": 70.28,
+        "accuracy_gain_from_baseline": 1.9399999999999977,
+        "relative_gain_from_baseline_percent": 2.7603870233352272
+    },
+    {
+        "teacher_size": "plain10",
+        "teacher_checkpoint": "k_plain10_teacher.pth",
+        "teacher_accuracy": 86.2,
+        "student_size": "plain2",
+        "student_checkpoint": "/Users/kellyhassett/Library/CloudStorage/OneDrive-Personal/purdue_msai/courses/ECE570_ai/project/TAKD-new/k_implementation/k_saved_students/k_student:plain2_teacher:plain10.pth",
+        "student_accuracy": 70.83,
+        "student_best_epoch": 124,
+        "baseline_nokd_student_checkpoint": "k_plain2_teacher.pth",
+        "baseline_nokd_student_accuracy": 70.28,
+        "accuracy_gain_from_baseline": 0.5499999999999972,
+        "relative_gain_from_baseline_percent": 0.7825839499146231
+    }
+]
